@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>I'm Sorry Janamyyyyyy❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#ffe6ec;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.box{
+    text-align:center;
+}
+
+h1{
+    color:#d6336c;
+}
+
+p{
+    font-size:20px;
+    max-width:500px;
+}
+
+button{
+    padding:15px 30px;
+    margin:15px;
+    font-size:18px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff4d6d;
+    color:white;
+}
+
+#no{
+    background:#555;
+    color:white;
+    position:absolute;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>I'm Really Sorry ❤️</h1>
+
+    <p>
+        Bash ka kana janamyyyy, plz janamm ho naw cutie si meri.
+        Yaw dress ba hm dartha wakhalam.
+    </p>
+
+    <button id="yes">I Forgive You ❤️</button>
+    <button id="no">No 😅</button>
+</div>
+
+<script>
+const noBtn=document.getElementById("no");
+const yesBtn=document.getElementById("yes");
+
+noBtn.addEventListener("mouseover",()=>{
+    const x=Math.random()*(window.innerWidth-120);
+    const y=Math.random()*(window.innerHeight-60);
+
+    noBtn.style.left=x+"px";
+    noBtn.style.top=y+"px";
+});
+
+yesBtn.onclick=()=>{
+    document.body.innerHTML=`
+    <div style="display:flex;justify-content:center;align-items:center;height:100vh;
+    flex-direction:column;font-family:Arial;background:#ffe6ec;">
+        <h1>Thank You ❤️</h1>
+        <h2>I promise I'll do better.</h2>
+        <div style="font-size:80px;">🥹💖</div>
+    </div>`;
+};
+</script>
+
+</body>
+</html>
